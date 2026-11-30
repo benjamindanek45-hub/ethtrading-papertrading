@@ -1,9 +1,9 @@
 {
   "routine": "eis",
-  "stempel": "2026-11-29T18:22:09+00:00",
+  "stempel": "2026-11-30T18:22:58+00:00",
   "melden": false,
   "kennung": "",
   "text": "",
-  "hinweis": "2026-11-30 00:00-08:30: min 2.2 C um 01:00, morgens min 2.9 C, 0 Std kalt+klar+windstill, Wolken 100-100%, Wind bis 12 km/h, Schnee 0.0 cm",
+  "hinweis": "2026-12-01 00:00-08:30: min 1.9 C um 00:00, morgens min 2.0 C, 0 Std kalt+klar+windstill, Wolken 99-100%, Wind bis 18 km/h, Schnee 0.0 cm",
   "erwartet_alle": "36h"
 }
