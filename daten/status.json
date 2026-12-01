@@ -1,13 +1,13 @@
 {
-  "zeit": "2026-11-30T00:30:27.402302+00:00",
+  "zeit": "2026-12-01T00:30:05.168965+00:00",
   "alles_gut": true,
   "statusbot": "active",
   "server": {
-    "platte_pct": 69,
-    "platte_frei": "23G",
-    "last": "0.16 0.04 0.01",
+    "platte_pct": 70,
+    "platte_frei": "22G",
+    "last": "0.09 0.08 0.07",
     "speicher_frei_pct": 80,
-    "api_ms": 303,
+    "api_ms": 276,
     "uhr_abweichung_s": 0.1
   },
   "server_probleme": [],
@@ -44,25 +44,25 @@
       "exit": "0",
       "live": true,
       "positionen": 2,
-      "ergebnis_pct": 16.0,
-      "im_markt_pct": 21,
+      "ergebnis_pct": 17.56,
+      "im_markt_pct": 19,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.127,
       "slippage_trades": 9,
       "log": [
-        "2026-11-29T00:10:18.386819+00:00  INFO   HAEDALUSDT: Tag 1 von 7, Kurs 0.02109, Stand … USDT.",
-        "2026-11-29T00:10:19.168736+00:00  INFO   XLFUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-11-29T00:10:19.427254+00:00  INFO   FXIUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-11-29T00:10:19.686072+00:00  INFO   BIDUUSDT: verworfen — Umsatz 0.1 Mio unter 20, tokenisierte Aktie.",
-        "2026-11-29T00:10:19.946158+00:00  INFO   YINNUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-11-29T00:10:20.206236+00:00  INFO   KBHKDUSDT: verworfen — Umsatz 0.3 Mio unter 20, tokenisierte Aktie.",
         "2026-11-29T00:10:24.652822+00:00  INFO   Fertig. 910 Kontrakte, 0 in Beobachtung, 2 offen, 7 erledigt.",
         "2026-11-30T00:10:20.904663+00:00  INFO   === Lauf LIVE ===",
         "2026-11-30T00:10:22.068794+00:00  INFO   SQDUSDT: Tag 5 von 7, Kurs 0.01209, Stand … USDT.",
         "2026-11-30T00:10:22.648822+00:00  INFO   HAEDALUSDT: Tag 2 von 7, Kurs 0.01915, Stand … USDT.",
         "2026-11-30T00:10:43.918467+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
-        "2026-11-30T00:10:44.847605+00:00  INFO   Fertig. 910 Kontrakte, 0 in Beobachtung, 2 offen, 7 erledigt."
+        "2026-11-30T00:10:44.847605+00:00  INFO   Fertig. 910 Kontrakte, 0 in Beobachtung, 2 offen, 7 erledigt.",
+        "2026-12-01T00:10:03.093806+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-01T00:10:04.493301+00:00  INFO   SQDUSDT: Tag 6 von 7, Kurs 0.0121, Stand … USDT.",
+        "2026-12-01T00:10:05.028265+00:00  INFO   HAEDALUSDT: Tag 3 von 7, Kurs 0.01713, Stand … USDT.",
+        "2026-12-01T00:10:06.045898+00:00  INFO   TTWOBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
+        "2026-12-01T00:10:27.049206+00:00  INFO   Fertig. 910 Kontrakte, 0 in Beobachtung, 2 offen, 7 erledigt."
       ]
     },
     {
@@ -71,32 +71,32 @@
       "probleme": [],
       "hinweise": [
         "STOP-Datei gesetzt — keine neuen Positionen",
-        "XLMUSDT seit 46 Tagen offen"
+        "XLMUSDT seit 47 Tagen offen"
       ],
       "timer": "active",
       "lauf_vor_h": 0.2,
       "exit": "0",
       "live": true,
       "positionen": 1,
-      "ergebnis_pct": -7.84,
+      "ergebnis_pct": -7.76,
       "im_markt_pct": 7,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.013,
       "slippage_trades": 29,
       "log": [
-        "2026-11-30T00:16:00.952118+00:00  INFO   ADAUSDT: kein Signal — 10-Tage-Rendite -4.79 %, Schwelle -20.53 %",
-        "2026-11-30T00:16:03.764768+00:00  INFO   SOLUSDT: kein Signal — 10-Tage-Rendite -1.99 %, Schwelle -19.14 %",
-        "2026-11-30T00:16:06.475733+00:00  INFO   DOGEUSDT: kein Signal — 10-Tage-Rendite -1.11 %, Schwelle -19.00 %",
-        "2026-11-30T00:16:09.266444+00:00  INFO   DOTUSDT: kein Signal — 10-Tage-Rendite -10.00 %, Schwelle -21.66 %",
-        "2026-11-30T00:16:11.877802+00:00  INFO   AVAXUSDT: kein Signal — 10-Tage-Rendite -6.67 %, Schwelle -21.76 %",
-        "2026-11-30T00:16:14.454062+00:00  INFO   LTCUSDT: kein Signal — 10-Tage-Rendite +2.08 %, Schwelle -17.38 %",
-        "2026-11-30T00:16:17.058127+00:00  INFO   LINKUSDT: kein Signal — 10-Tage-Rendite +2.41 %, Schwelle -17.76 %",
-        "2026-11-30T00:16:19.662082+00:00  INFO   BCHUSDT: kein Signal — 10-Tage-Rendite +2.64 %, Schwelle -19.02 %",
-        "2026-11-30T00:16:22.252412+00:00  INFO   XLMUSDT: halten — Schluss 0.1235 unter SMA10 0.1263 (-32.33 %)",
-        "2026-11-30T00:16:24.825511+00:00  INFO   TRXUSDT: kein Signal — 10-Tage-Rendite -3.42 %, Schwelle -6.67 %",
-        "2026-11-30T00:16:27.498392+00:00  INFO   ATOMUSDT: kein Signal — 10-Tage-Rendite -9.54 %, Schwelle -17.61 %",
-        "2026-11-30T00:16:27.499622+00:00  INFO   Fertig. 0 gekauft, 1 verkauft, 0 uebersprungen."
+        "2026-12-01T00:15:22.537028+00:00  INFO   ADAUSDT: kein Signal — 10-Tage-Rendite +2.00 %, Schwelle -20.53 %",
+        "2026-12-01T00:15:26.954079+00:00  INFO   SOLUSDT: kein Signal — 10-Tage-Rendite +3.45 %, Schwelle -19.14 %",
+        "2026-12-01T00:15:31.145968+00:00  INFO   DOGEUSDT: kein Signal — 10-Tage-Rendite +6.82 %, Schwelle -19.00 %",
+        "2026-12-01T00:15:35.115875+00:00  INFO   DOTUSDT: kein Signal — 10-Tage-Rendite -3.19 %, Schwelle -21.66 %",
+        "2026-12-01T00:15:39.039815+00:00  INFO   AVAXUSDT: kein Signal — 10-Tage-Rendite -2.27 %, Schwelle -21.76 %",
+        "2026-12-01T00:15:42.670733+00:00  INFO   LTCUSDT: kein Signal — 10-Tage-Rendite +7.62 %, Schwelle -17.38 %",
+        "2026-12-01T00:15:46.693503+00:00  INFO   LINKUSDT: kein Signal — 10-Tage-Rendite +8.05 %, Schwelle -17.76 %",
+        "2026-12-01T00:15:50.853944+00:00  INFO   BCHUSDT: kein Signal — 10-Tage-Rendite +9.28 %, Schwelle -19.02 %",
+        "2026-12-01T00:15:54.376623+00:00  INFO   XLMUSDT: halten — Schluss 0.1214 unter SMA10 0.1257 (-33.48 %)",
+        "2026-12-01T00:15:58.950724+00:00  INFO   TRXUSDT: kein Signal — 10-Tage-Rendite -2.22 %, Schwelle -6.67 %",
+        "2026-12-01T00:16:02.758336+00:00  INFO   ATOMUSDT: kein Signal — 10-Tage-Rendite -2.26 %, Schwelle -17.61 %",
+        "2026-12-01T00:16:02.758857+00:00  INFO   Fertig. 0 gekauft, 0 verkauft, 0 uebersprungen."
       ]
     }
   ]
