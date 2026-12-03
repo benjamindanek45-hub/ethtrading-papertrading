@@ -1,9 +1,9 @@
 {
   "routine": "muell",
-  "stempel": "2026-12-02T12:46:27+00:00",
-  "melden": true,
-  "kennung": "muell-2026-12-02T12-a66467",
-  "text": "Morgen rausstellen: Hausmüll.",
-  "hinweis": "Hermann-Löns-Weg (Bezirk 132), Hausmüll 2-wö., 101 eigene von 191 Terminen, naechster 2026-12-03",
+  "stempel": "2026-12-03T12:45:48+00:00",
+  "melden": false,
+  "kennung": "",
+  "text": "",
+  "hinweis": "Hermann-Löns-Weg (Bezirk 132), Hausmüll 2-wö., 101 eigene von 191 Terminen, naechster 2026-12-07",
   "erwartet_alle": "36h"
 }
