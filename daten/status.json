@@ -1,13 +1,13 @@
 {
-  "zeit": "2026-12-05T00:30:46.243530+00:00",
+  "zeit": "2026-12-06T00:30:10.191966+00:00",
   "alles_gut": true,
   "statusbot": "active",
   "server": {
-    "platte_pct": 75,
-    "platte_frei": "19G",
-    "last": "0.08 0.10 0.03",
-    "speicher_frei_pct": 80,
-    "api_ms": 361,
+    "platte_pct": 77,
+    "platte_frei": "17G",
+    "last": "0.06 0.04 0.00",
+    "speicher_frei_pct": 82,
+    "api_ms": 350,
     "uhr_abweichung_s": 0.1
   },
   "server_probleme": [],
@@ -43,18 +43,14 @@
       "lauf_vor_h": 0.3,
       "exit": "0",
       "live": true,
-      "positionen": 3,
-      "ergebnis_pct": 21.67,
-      "im_markt_pct": 28,
+      "positionen": 2,
+      "ergebnis_pct": 20.88,
+      "im_markt_pct": 20,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.149,
       "slippage_trades": 12,
       "log": [
-        "2026-12-05T00:10:20.452697+00:00  INFO   AKESOHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-05T00:10:20.739120+00:00  INFO   BEONEHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-05T00:10:21.015443+00:00  INFO   CATLHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-05T00:10:21.313085+00:00  INFO   VGTHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-05T00:10:21.600016+00:00  INFO   BIRENHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-05T00:10:21.862704+00:00  INFO   ILUVATARHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-05T00:10:22.148607+00:00  INFO   HUAHONGHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
@@ -62,7 +58,11 @@
         "2026-12-05T00:10:22.928411+00:00  INFO   BILIHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-05T00:10:23.201062+00:00  INFO   WUXIBIOHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-05T00:10:28.216676+00:00  INFO   STABLEUSDT: SHORT 5152 eroeffnet (upbit), Stop 0.023292.",
-        "2026-12-05T00:10:31.205036+00:00  INFO   Fertig. 922 Kontrakte, 0 in Beobachtung, 3 offen, 9 erledigt."
+        "2026-12-05T00:10:31.205036+00:00  INFO   Fertig. 922 Kontrakte, 0 in Beobachtung, 3 offen, 9 erledigt.",
+        "2026-12-06T00:10:22.617799+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-06T00:10:23.756940+00:00  INFO   BLESSUSDT: Tag 3 von 7, Kurs 0.013412, Stand … USDT.",
+        "2026-12-06T00:10:24.813626+00:00  INFO   STABLEUSDT: Tag 1 von 7, Kurs 0.01648, Stand … USDT.",
+        "2026-12-06T00:10:28.250723+00:00  INFO   Fertig. 922 Kontrakte, 0 in Beobachtung, 2 offen, 10 erledigt."
       ]
     },
     {
@@ -85,5 +85,99 @@
       "slippage_trades": null,
       "log": null
     }
-  ]
+  ],
+  "p4_papier": {
+    "kosten_je_seite": 0.0031,
+    "erledigt": [
+      {
+        "symbol": "INITUSDT",
+        "quelle": "Upbit",
+        "art": "warnung",
+        "notiz_am": "2026-10-26",
+        "ein_am": "2026-10-27",
+        "ende_am": "2026-10-28",
+        "ende": "Stop",
+        "netto_pct": -20.62
+      },
+      {
+        "symbol": "XAIUSDT",
+        "quelle": "Bithumb",
+        "art": "aufheb",
+        "notiz_am": "2026-10-22",
+        "ein_am": "2026-10-23",
+        "ende_am": "2026-10-30",
+        "ende": "Zeit",
+        "netto_pct": 11.324
+      },
+      {
+        "symbol": "BLURUSDT",
+        "quelle": "Upbit",
+        "art": "delist",
+        "notiz_am": "2026-10-30",
+        "ein_am": "2026-10-31",
+        "ende_am": "2026-11-07",
+        "ende": "Zeit",
+        "netto_pct": 16.536
+      },
+      {
+        "symbol": "MANTRAUSDT",
+        "quelle": "Upbit",
+        "art": "delist",
+        "notiz_am": "2026-11-13",
+        "ein_am": "2026-11-14",
+        "ende_am": "2026-11-21",
+        "ende": "Zeit",
+        "netto_pct": 29.476
+      },
+      {
+        "symbol": "SKYUSDT",
+        "quelle": "Upbit",
+        "art": "warnung",
+        "notiz_am": "2026-11-23",
+        "ein_am": "2026-11-24",
+        "ende_am": "2026-11-28",
+        "ende": "Stop",
+        "netto_pct": -20.62
+      },
+      {
+        "symbol": "0GUSDT",
+        "quelle": "Upbit",
+        "art": "warnung",
+        "notiz_am": "2026-11-24",
+        "ein_am": "2026-11-25",
+        "ende_am": "2026-11-28",
+        "ende": "Stop",
+        "netto_pct": -20.62
+      },
+      {
+        "symbol": "CYBERUSDT",
+        "quelle": "Upbit",
+        "art": "warnung",
+        "notiz_am": "2026-11-23",
+        "ein_am": "2026-11-24",
+        "ende_am": "2026-12-01",
+        "ende": "Zeit",
+        "netto_pct": 9.808
+      },
+      {
+        "symbol": "CVCUSDT",
+        "quelle": "Upbit",
+        "art": "warnung",
+        "notiz_am": "2026-11-27",
+        "ein_am": "2026-11-28",
+        "ende_am": "2026-12-05",
+        "ende": "Zeit",
+        "netto_pct": 34.444
+      }
+    ],
+    "offen": [
+      {
+        "symbol": "APEUSDT",
+        "quelle": "Upbit",
+        "art": "warnung",
+        "notiz_am": "2026-12-03",
+        "ein_am": "2026-12-04"
+      }
+    ]
+  }
 }
