@@ -1,13 +1,13 @@
 {
-  "zeit": "2026-12-06T00:30:10.191966+00:00",
+  "zeit": "2026-12-07T00:30:20.294738+00:00",
   "alles_gut": true,
   "statusbot": "active",
   "server": {
-    "platte_pct": 77,
-    "platte_frei": "17G",
-    "last": "0.06 0.04 0.00",
-    "speicher_frei_pct": 82,
-    "api_ms": 350,
+    "platte_pct": 80,
+    "platte_frei": "15G",
+    "last": "0.00 0.00 0.08",
+    "speicher_frei_pct": 80,
+    "api_ms": 278,
     "uhr_abweichung_s": 0.1
   },
   "server_probleme": [],
@@ -44,17 +44,13 @@
       "exit": "0",
       "live": true,
       "positionen": 2,
-      "ergebnis_pct": 20.88,
-      "im_markt_pct": 20,
+      "ergebnis_pct": 14.27,
+      "im_markt_pct": 15,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.149,
       "slippage_trades": 12,
       "log": [
-        "2026-12-05T00:10:21.600016+00:00  INFO   BIRENHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-05T00:10:21.862704+00:00  INFO   ILUVATARHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-05T00:10:22.148607+00:00  INFO   HUAHONGHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-05T00:10:22.669189+00:00  INFO   UBTECHHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-05T00:10:22.928411+00:00  INFO   BILIHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-05T00:10:23.201062+00:00  INFO   WUXIBIOHKDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-05T00:10:28.216676+00:00  INFO   STABLEUSDT: SHORT 5152 eroeffnet (upbit), Stop 0.023292.",
@@ -62,7 +58,11 @@
         "2026-12-06T00:10:22.617799+00:00  INFO   === Lauf LIVE ===",
         "2026-12-06T00:10:23.756940+00:00  INFO   BLESSUSDT: Tag 3 von 7, Kurs 0.013412, Stand … USDT.",
         "2026-12-06T00:10:24.813626+00:00  INFO   STABLEUSDT: Tag 1 von 7, Kurs 0.01648, Stand … USDT.",
-        "2026-12-06T00:10:28.250723+00:00  INFO   Fertig. 922 Kontrakte, 0 in Beobachtung, 2 offen, 10 erledigt."
+        "2026-12-06T00:10:28.250723+00:00  INFO   Fertig. 922 Kontrakte, 0 in Beobachtung, 2 offen, 10 erledigt.",
+        "2026-12-07T00:10:22.630385+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-07T00:10:23.792537+00:00  INFO   BLESSUSDT: Tag 4 von 7, Kurs 0.014587, Stand … USDT.",
+        "2026-12-07T00:10:24.345739+00:00  INFO   STABLEUSDT: Tag 2 von 7, Kurs 0.01596, Stand … USDT.",
+        "2026-12-07T00:10:36.738392+00:00  INFO   Fertig. 922 Kontrakte, 0 in Beobachtung, 2 offen, 10 erledigt."
       ]
     },
     {
@@ -77,7 +77,7 @@
       "exit": null,
       "live": null,
       "positionen": 0,
-      "ergebnis_pct": -7.75,
+      "ergebnis_pct": -100.0,
       "im_markt_pct": null,
       "fehlerzeilen": null,
       "uebersprungen": null,
