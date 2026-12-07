@@ -1,9 +1,9 @@
 {
   "routine": "muell",
-  "stempel": "2026-12-06T12:46:59+00:00",
-  "melden": true,
-  "kennung": "muell-2026-12-06T12-fedbf8",
-  "text": "Morgen rausstellen: Gelber Sack.",
-  "hinweis": "Hermann-Löns-Weg (Bezirk 132), Hausmüll 2-wö., 99 eigene von 188 Terminen, naechster 2026-12-07",
+  "stempel": "2026-12-07T12:46:55+00:00",
+  "melden": false,
+  "kennung": "",
+  "text": "",
+  "hinweis": "Hermann-Löns-Weg (Bezirk 132), Hausmüll 2-wö., 99 eigene von 188 Terminen, naechster 2026-12-10",
   "erwartet_alle": "36h"
 }
