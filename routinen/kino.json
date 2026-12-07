@@ -1,9 +1,9 @@
 {
   "routine": "kino",
-  "stempel": "2026-11-30T05:47:45+00:00",
-  "melden": false,
-  "kennung": "",
-  "text": "",
-  "hinweis": "10 Filme im Programm, 0 passend",
+  "stempel": "2026-12-07T05:46:58+00:00",
+  "melden": true,
+  "kennung": "kino-2026-12-07T05-721b8c",
+  "text": "Neu im Hall of Fame: Unholy Night - Heilige Nacht, höllische Nacht (Horror/Thriller).",
+  "hinweis": "15 Filme im Programm, 1 passend",
   "erwartet_alle": "10d"
 }
