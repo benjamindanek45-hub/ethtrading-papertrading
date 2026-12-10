@@ -1,17 +1,17 @@
 {
-  "zeit": "2026-12-09T00:30:08.542697+00:00",
+  "zeit": "2026-12-10T00:30:18.040090+00:00",
   "alles_gut": false,
   "statusbot": "active",
   "server": {
-    "platte_pct": 89,
-    "platte_frei": "8.2G",
-    "last": "0.32 0.21 0.13",
-    "speicher_frei_pct": 85,
-    "api_ms": 367,
+    "platte_pct": 85,
+    "platte_frei": "12G",
+    "last": "0.09 0.10 0.09",
+    "speicher_frei_pct": 83,
+    "api_ms": 273,
     "uhr_abweichung_s": 0.1
   },
   "server_probleme": [
-    "Platte zu 89 % belegt (noch 8.2G frei)"
+    "Platte zu 85 % belegt (noch 12G frei)"
   ],
   "bruecke_probleme": [],
   "stillgelegt_probleme": [],
@@ -46,46 +46,26 @@
       "exit": "0",
       "live": true,
       "positionen": 1,
-      "ergebnis_pct": 11.63,
-      "im_markt_pct": 11,
+      "ergebnis_pct": 12.81,
+      "im_markt_pct": 9,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.149,
       "slippage_trades": 12,
       "log": [
-        "2026-12-09T00:10:01.448971+00:00  INFO   SPMOUSDT: neu gelistet, wird in diesem Lauf bewertet.",
-        "2026-12-09T00:10:01.449079+00:00  INFO   SPYMUSDT: neu gelistet, wird in diesem Lauf bewertet.",
-        "2026-12-09T00:10:01.757644+00:00  INFO   ANUUUSDT: verworfen — Umsatz 0.1 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-09T00:10:02.025327+00:00  INFO   ANDDUSDT: verworfen — Umsatz 0.1 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-09T00:10:02.292220+00:00  INFO   NVDUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-09T00:10:02.576499+00:00  INFO   DAMDUSDT: verworfen — Umsatz 0.1 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-09T00:10:02.837457+00:00  INFO   VXUSUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-09T00:10:03.095699+00:00  INFO   AVUVUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-09T00:10:03.351254+00:00  INFO   SPMOUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-09T00:10:03.617807+00:00  INFO   SPYMUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-09T00:10:16.456727+00:00  INFO   Papier Upbit (warnung): AHTUSDT kein Bitget-Perp.",
-        "2026-12-09T00:10:17.377383+00:00  INFO   Fertig. 930 Kontrakte, 0 in Beobachtung, 1 offen, 11 erledigt."
+        "2026-12-10T00:10:13.962938+00:00  INFO   CIBRUSDT: neu gelistet, wird in diesem Lauf bewertet.",
+        "2026-12-10T00:10:14.257312+00:00  INFO   HONUSDT: verworfen — Umsatz 0.1 Mio unter 20, tokenisierte Aktie.",
+        "2026-12-10T00:10:14.530771+00:00  INFO   QTUMETFUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
+        "2026-12-10T00:10:14.819289+00:00  INFO   NTSKUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
+        "2026-12-10T00:10:15.082829+00:00  INFO   CIBRUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
+        "2026-12-10T00:10:15.764574+00:00  INFO   COSTBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
+        "2026-12-10T00:10:15.764866+00:00  INFO   XIAOMIBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
+        "2026-12-10T00:10:15.764980+00:00  INFO   ZHONGJIBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
+        "2026-12-10T00:10:16.049888+00:00  INFO   CLEARUSDT: neu am Upbit-KRW-Markt, kein Bitget-Perp.",
+        "2026-12-10T00:10:19.678125+00:00  INFO   IOTXUSDT: Signal am Upbit-KRW-Markt, aber Topf 'upbit' ist voll — ausgelassen.",
+        "2026-12-10T00:10:20.610351+00:00  INFO   STRNUSDT: neu am Bithumb-KRW-Markt, kein Bitget-Perp.",
+        "2026-12-10T00:10:31.115947+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 1 offen, 11 erledigt."
       ]
-    },
-    {
-      "kurz": "ruecklauf",
-      "name": "Projekt 3 — Ruecklauf (ausgelaufen)",
-      "probleme": [],
-      "hinweise": [
-        "ausgelaufen am 02.12.2026, Timer aus, keine neuen Trades"
-      ],
-      "timer": null,
-      "lauf_vor_h": null,
-      "exit": null,
-      "live": null,
-      "positionen": 0,
-      "ergebnis_pct": -100.0,
-      "im_markt_pct": null,
-      "fehlerzeilen": null,
-      "uebersprungen": null,
-      "slippage_median_pct": null,
-      "slippage_trades": null,
-      "log": null
     }
   ],
   "p4_papier": {
