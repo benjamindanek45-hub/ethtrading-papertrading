@@ -1,17 +1,17 @@
 {
-  "zeit": "2026-12-10T00:30:18.040090+00:00",
+  "zeit": "2026-12-11T00:30:09.162690+00:00",
   "alles_gut": false,
   "statusbot": "active",
   "server": {
-    "platte_pct": 85,
-    "platte_frei": "12G",
-    "last": "0.09 0.10 0.09",
+    "platte_pct": 86,
+    "platte_frei": "11G",
+    "last": "0.02 0.09 0.17",
     "speicher_frei_pct": 83,
-    "api_ms": 273,
-    "uhr_abweichung_s": 0.1
+    "api_ms": 324,
+    "uhr_abweichung_s": 0.2
   },
   "server_probleme": [
-    "Platte zu 85 % belegt (noch 12G frei)"
+    "Platte zu 86 % belegt (noch 11G frei)"
   ],
   "bruecke_probleme": [],
   "stillgelegt_probleme": [],
@@ -46,16 +46,13 @@
       "exit": "0",
       "live": true,
       "positionen": 1,
-      "ergebnis_pct": 12.81,
+      "ergebnis_pct": 12.93,
       "im_markt_pct": 9,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.149,
       "slippage_trades": 12,
       "log": [
-        "2026-12-10T00:10:13.962938+00:00  INFO   CIBRUSDT: neu gelistet, wird in diesem Lauf bewertet.",
-        "2026-12-10T00:10:14.257312+00:00  INFO   HONUSDT: verworfen — Umsatz 0.1 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-10T00:10:14.530771+00:00  INFO   QTUMETFUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-10T00:10:14.819289+00:00  INFO   NTSKUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-10T00:10:15.082829+00:00  INFO   CIBRUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-10T00:10:15.764574+00:00  INFO   COSTBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
@@ -64,7 +61,10 @@
         "2026-12-10T00:10:16.049888+00:00  INFO   CLEARUSDT: neu am Upbit-KRW-Markt, kein Bitget-Perp.",
         "2026-12-10T00:10:19.678125+00:00  INFO   IOTXUSDT: Signal am Upbit-KRW-Markt, aber Topf 'upbit' ist voll — ausgelassen.",
         "2026-12-10T00:10:20.610351+00:00  INFO   STRNUSDT: neu am Bithumb-KRW-Markt, kein Bitget-Perp.",
-        "2026-12-10T00:10:31.115947+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 1 offen, 11 erledigt."
+        "2026-12-10T00:10:31.115947+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 1 offen, 11 erledigt.",
+        "2026-12-11T00:10:08.337004+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-11T00:10:09.541408+00:00  INFO   STABLEUSDT: Tag 6 von 7, Kurs 0.01582, Stand … USDT.",
+        "2026-12-11T00:10:34.243256+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 1 offen, 11 erledigt."
       ]
     }
   ],
@@ -150,16 +150,18 @@
         "ende_am": "2026-12-05",
         "ende": "Zeit",
         "netto_pct": 34.444
-      }
-    ],
-    "offen": [
+      },
       {
         "symbol": "APEUSDT",
         "quelle": "Upbit",
         "art": "warnung",
         "notiz_am": "2026-12-03",
-        "ein_am": "2026-12-04"
+        "ein_am": "2026-12-04",
+        "ende_am": "2026-12-11",
+        "ende": "Zeit",
+        "netto_pct": 1.12
       }
-    ]
+    ],
+    "offen": []
   }
 }
