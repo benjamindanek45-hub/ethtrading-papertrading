@@ -1,14 +1,14 @@
 {
-  "zeit": "2026-12-11T00:30:09.162690+00:00",
+  "zeit": "2026-12-12T00:30:07.892290+00:00",
   "alles_gut": false,
   "statusbot": "active",
   "server": {
     "platte_pct": 86,
     "platte_frei": "11G",
-    "last": "0.02 0.09 0.17",
+    "last": "0.08 0.11 0.10",
     "speicher_frei_pct": 83,
-    "api_ms": 324,
-    "uhr_abweichung_s": 0.2
+    "api_ms": 343,
+    "uhr_abweichung_s": 0.1
   },
   "server_probleme": [
     "Platte zu 86 % belegt (noch 11G frei)"
@@ -45,26 +45,26 @@
       "lauf_vor_h": 0.3,
       "exit": "0",
       "live": true,
-      "positionen": 1,
-      "ergebnis_pct": 12.93,
-      "im_markt_pct": 9,
+      "positionen": 0,
+      "ergebnis_pct": 13.52,
+      "im_markt_pct": 0,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.149,
       "slippage_trades": 12,
       "log": [
-        "2026-12-10T00:10:14.819289+00:00  INFO   NTSKUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-10T00:10:15.082829+00:00  INFO   CIBRUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-10T00:10:15.764574+00:00  INFO   COSTBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
-        "2026-12-10T00:10:15.764866+00:00  INFO   XIAOMIBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
-        "2026-12-10T00:10:15.764980+00:00  INFO   ZHONGJIBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
         "2026-12-10T00:10:16.049888+00:00  INFO   CLEARUSDT: neu am Upbit-KRW-Markt, kein Bitget-Perp.",
         "2026-12-10T00:10:19.678125+00:00  INFO   IOTXUSDT: Signal am Upbit-KRW-Markt, aber Topf 'upbit' ist voll — ausgelassen.",
         "2026-12-10T00:10:20.610351+00:00  INFO   STRNUSDT: neu am Bithumb-KRW-Markt, kein Bitget-Perp.",
         "2026-12-10T00:10:31.115947+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 1 offen, 11 erledigt.",
         "2026-12-11T00:10:08.337004+00:00  INFO   === Lauf LIVE ===",
         "2026-12-11T00:10:09.541408+00:00  INFO   STABLEUSDT: Tag 6 von 7, Kurs 0.01582, Stand … USDT.",
-        "2026-12-11T00:10:34.243256+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 1 offen, 11 erledigt."
+        "2026-12-11T00:10:34.243256+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 1 offen, 11 erledigt.",
+        "2026-12-12T00:10:00.463400+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-12T00:10:01.955439+00:00  INFO   STABLEUSDT: Position geschlossen (5152).",
+        "2026-12-12T00:10:02.700572+00:00  INFO   PREDICTUSDT: neu im Binance-Spot, kein Bitget-Perp.",
+        "2026-12-12T00:10:31.019527+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
+        "2026-12-12T00:10:31.819424+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 0 offen, 12 erledigt."
       ]
     }
   ],
