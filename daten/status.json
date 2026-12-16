@@ -1,17 +1,17 @@
 {
-  "zeit": "2026-12-15T00:30:23.787406+00:00",
+  "zeit": "2026-12-16T00:30:07.418829+00:00",
   "alles_gut": false,
   "statusbot": "active",
   "server": {
-    "platte_pct": 87,
-    "platte_frei": "9.7G",
-    "last": "0.19 0.13 0.10",
-    "speicher_frei_pct": 80,
-    "api_ms": 329,
+    "platte_pct": 86,
+    "platte_frei": "11G",
+    "last": "0.18 0.15 0.17",
+    "speicher_frei_pct": 82,
+    "api_ms": 370,
     "uhr_abweichung_s": 0.1
   },
   "server_probleme": [
-    "Platte zu 87 % belegt (noch 9.7G frei)"
+    "Platte zu 86 % belegt (noch 11G frei)"
   ],
   "bruecke_probleme": [],
   "stillgelegt_probleme": [],
@@ -39,32 +39,32 @@
       "name": "Projekt 4 — Neulistungen",
       "probleme": [],
       "hinweise": [
-        "Einstiegs-Slippage je Regel (Median, + = zu unseren Lasten): bithumb +0.14 % (n=6), coinbase +0.15 % (n=1), upbit +1.05 % (n=5)"
+        "Einstiegs-Slippage je Regel (Median, + = zu unseren Lasten): bithumb +0.26 % (n=8), coinbase +0.15 % (n=1), upbit +0.67 % (n=6)"
       ],
       "timer": "active",
       "lauf_vor_h": 0.3,
       "exit": "0",
       "live": true,
-      "positionen": 0,
-      "ergebnis_pct": 13.52,
-      "im_markt_pct": 0,
+      "positionen": 3,
+      "ergebnis_pct": 13.23,
+      "im_markt_pct": 29,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
-      "slippage_median_pct": 0.149,
-      "slippage_trades": 12,
+      "slippage_median_pct": 0.293,
+      "slippage_trades": 15,
       "log": [
-        "2026-12-12T00:10:01.955439+00:00  INFO   STABLEUSDT: Position geschlossen (5152).",
-        "2026-12-12T00:10:02.700572+00:00  INFO   PREDICTUSDT: neu im Binance-Spot, kein Bitget-Perp.",
-        "2026-12-12T00:10:31.019527+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
-        "2026-12-12T00:10:31.819424+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 0 offen, 12 erledigt.",
-        "2026-12-13T00:10:00.444554+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-13T00:10:13.034644+00:00  WARN   Papier Upbit: '웨이브(WAVES) 거래지원 종료 안내 (1/11 15:00)' vom 2026-12-11 — Lauf verpasst.",
         "2026-12-13T00:10:13.837406+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 0 offen, 12 erledigt.",
         "2026-12-14T00:10:00.261681+00:00  INFO   === Lauf LIVE ===",
         "2026-12-14T00:10:22.718071+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 0 offen, 12 erledigt.",
         "2026-12-15T00:10:21.242720+00:00  INFO   === Lauf LIVE ===",
         "2026-12-15T00:10:45.709512+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
-        "2026-12-15T00:10:46.515909+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 0 offen, 12 erledigt."
+        "2026-12-15T00:10:46.515909+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 0 offen, 12 erledigt.",
+        "2026-12-16T00:10:00.885180+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-16T00:10:06.876828+00:00  INFO   BNBUSDT: SHORT 0.35 eroeffnet (upbit), Stop 516.588.",
+        "2026-12-16T00:10:12.683721+00:00  INFO   MEMEUSDT: SHORT 139315 eroeffnet (bithumb), Stop 0.00043068.",
+        "2026-12-16T00:10:17.397005+00:00  INFO   QNTUSDT: SHORT 0.44 eroeffnet (bithumb), Stop 136.572.",
+        "2026-12-16T00:10:35.500639+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
+        "2026-12-16T00:10:36.416318+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt."
       ]
     }
   ],
