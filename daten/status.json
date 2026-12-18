@@ -1,17 +1,17 @@
 {
-  "zeit": "2026-12-17T00:30:24.005404+00:00",
+  "zeit": "2026-12-18T00:30:24.283666+00:00",
   "alles_gut": false,
   "statusbot": "active",
   "server": {
-    "platte_pct": 86,
-    "platte_frei": "11G",
-    "last": "0.17 0.11 0.09",
-    "speicher_frei_pct": 82,
-    "api_ms": 351,
-    "uhr_abweichung_s": 0.2
+    "platte_pct": 87,
+    "platte_frei": "9.8G",
+    "last": "0.14 0.17 0.17",
+    "speicher_frei_pct": 81,
+    "api_ms": 352,
+    "uhr_abweichung_s": 0.1
   },
   "server_probleme": [
-    "Platte zu 86 % belegt (noch 11G frei)"
+    "Platte zu 87 % belegt (noch 9.8G frei)"
   ],
   "bruecke_probleme": [],
   "stillgelegt_probleme": [],
@@ -46,25 +46,25 @@
       "exit": "0",
       "live": true,
       "positionen": 3,
-      "ergebnis_pct": 13.91,
-      "im_markt_pct": 28,
+      "ergebnis_pct": 12.82,
+      "im_markt_pct": 29,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.293,
       "slippage_trades": 15,
       "log": [
-        "2026-12-16T00:10:12.683721+00:00  INFO   MEMEUSDT: SHORT 139315 eroeffnet (bithumb), Stop 0.00043068.",
-        "2026-12-16T00:10:17.397005+00:00  INFO   QNTUSDT: SHORT 0.44 eroeffnet (bithumb), Stop 136.572.",
-        "2026-12-16T00:10:35.500639+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
-        "2026-12-16T00:10:36.416318+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt.",
-        "2026-12-17T00:10:21.251119+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-17T00:10:22.646981+00:00  INFO   BNBUSDT: Tag 1 von 7, Kurs 429.85, Stand … USDT.",
-        "2026-12-17T00:10:23.269531+00:00  INFO   MEMEUSDT: Tag 1 von 7, Kurs 0.0003316, Stand … USDT.",
-        "2026-12-17T00:10:23.942870+00:00  INFO   QNTUSDT: Tag 1 von 7, Kurs 112.44, Stand … USDT.",
-        "2026-12-17T00:10:25.617453+00:00  INFO   BYDBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
-        "2026-12-17T00:10:25.617701+00:00  INFO   GIGADEVBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
         "2026-12-17T00:10:25.617768+00:00  INFO   POPMARTBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
-        "2026-12-17T00:11:04.534709+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt."
+        "2026-12-17T00:11:04.534709+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt.",
+        "2026-12-18T00:10:21.215730+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-18T00:10:22.401765+00:00  INFO   BNBUSDT: Tag 2 von 7, Kurs 437.95, Stand … USDT.",
+        "2026-12-18T00:10:22.944944+00:00  INFO   MEMEUSDT: Tag 2 von 7, Kurs 0.0003468, Stand … USDT.",
+        "2026-12-18T00:10:23.493980+00:00  INFO   QNTUSDT: Tag 2 von 7, Kurs 116.09, Stand … USDT.",
+        "2026-12-18T00:10:24.988931+00:00  INFO   NOTUSDT: Signal am Upbit-KRW-Markt, aber Topf 'upbit' ist voll — ausgelassen.",
+        "2026-12-18T00:10:25.912084+00:00  INFO   GENUSDT: neu am Bithumb-KRW-Markt, kein Bitget-Perp.",
+        "2026-12-18T00:10:35.597189+00:00  INFO   Papier Upbit (aufheb): EGLDUSDT SHORT 2.323, Stop 2.7876.",
+        "2026-12-18T00:10:35.597451+00:00  INFO   Papier Upbit (delist): REIUSDT kein Bitget-Perp.",
+        "2026-12-18T00:10:36.493377+00:00  INFO   Papier Bithumb (aufheb): EGLDUSDT schon offen.",
+        "2026-12-18T00:10:36.494511+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt."
       ]
     }
   ],
@@ -162,6 +162,14 @@
         "netto_pct": 1.12
       }
     ],
-    "offen": []
+    "offen": [
+      {
+        "symbol": "EGLDUSDT",
+        "quelle": "Upbit",
+        "art": "aufheb",
+        "notiz_am": "2026-12-17",
+        "ein_am": "2026-12-18"
+      }
+    ]
   }
 }
