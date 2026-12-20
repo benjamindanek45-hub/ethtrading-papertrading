@@ -1,9 +1,9 @@
 {
   "routine": "eis",
-  "stempel": "2026-12-17T18:22:42+00:00",
+  "stempel": "2026-12-20T18:22:43+00:00",
   "melden": false,
   "kennung": "",
   "text": "",
-  "hinweis": "2026-12-18 00:00-08:30: min 8.4 C um 00:00, morgens min 8.8 C, 0 Std kalt+klar+windstill, Wolken 100-100%, Wind bis 20 km/h, Schnee 0.0 cm",
+  "hinweis": "2026-12-21 00:00-08:30: min 6.6 C um 08:00, morgens min 6.6 C, 0 Std kalt+klar+windstill, Wolken 25-100%, Wind bis 9 km/h, Schnee 0.0 cm",
   "erwartet_alle": "36h"
 }
