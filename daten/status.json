@@ -1,13 +1,13 @@
 {
-  "zeit": "2026-12-21T00:30:18.885795+00:00",
+  "zeit": "2026-12-22T00:30:24.257413+00:00",
   "alles_gut": true,
   "statusbot": "active",
   "server": {
-    "platte_pct": 81,
-    "platte_frei": "15G",
-    "last": "0.17 0.11 0.09",
+    "platte_pct": 78,
+    "platte_frei": "17G",
+    "last": "0.05 0.08 0.08",
     "speicher_frei_pct": 80,
-    "api_ms": 386,
+    "api_ms": 382,
     "uhr_abweichung_s": 0.2
   },
   "server_probleme": [],
@@ -44,25 +44,25 @@
       "exit": "0",
       "live": true,
       "positionen": 3,
-      "ergebnis_pct": 12.15,
-      "im_markt_pct": 30,
+      "ergebnis_pct": 13.12,
+      "im_markt_pct": 29,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.293,
       "slippage_trades": 15,
       "log": [
-        "2026-12-19T00:10:20.661537+00:00  INFO   Papier Upbit (delist): AHTUSDT kein Bitget-Perp.",
-        "2026-12-19T00:10:21.473751+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt.",
-        "2026-12-20T00:10:00.441674+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-20T00:10:01.596922+00:00  INFO   BNBUSDT: Tag 4 von 7, Kurs 452.79, Stand … USDT.",
-        "2026-12-20T00:10:02.142773+00:00  INFO   MEMEUSDT: Tag 4 von 7, Kurs 0.0003536, Stand … USDT.",
         "2026-12-20T00:10:02.814203+00:00  INFO   QNTUSDT: Tag 4 von 7, Kurs 124.61, Stand … USDT.",
         "2026-12-20T00:10:11.250009+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt.",
         "2026-12-21T00:10:00.458523+00:00  INFO   === Lauf LIVE ===",
         "2026-12-21T00:10:01.570537+00:00  INFO   BNBUSDT: Tag 5 von 7, Kurs 450.42, Stand … USDT.",
         "2026-12-21T00:10:02.101667+00:00  INFO   MEMEUSDT: Tag 5 von 7, Kurs 0.0003402, Stand … USDT.",
         "2026-12-21T00:10:02.918591+00:00  INFO   QNTUSDT: Tag 5 von 7, Kurs 122.85, Stand … USDT.",
-        "2026-12-21T00:10:27.562664+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt."
+        "2026-12-21T00:10:27.562664+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt.",
+        "2026-12-22T00:10:18.979761+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-22T00:10:20.327686+00:00  INFO   BNBUSDT: Tag 6 von 7, Kurs 441.42, Stand … USDT.",
+        "2026-12-22T00:10:20.945791+00:00  INFO   MEMEUSDT: Tag 6 von 7, Kurs 0.0003299, Stand … USDT.",
+        "2026-12-22T00:10:21.557442+00:00  INFO   QNTUSDT: Tag 6 von 7, Kurs 115.65, Stand … USDT.",
+        "2026-12-22T00:10:53.129105+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt."
       ]
     }
   ],
