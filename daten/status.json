@@ -1,13 +1,13 @@
 {
-  "zeit": "2026-12-23T00:30:23.788909+00:00",
+  "zeit": "2026-12-24T00:30:24.571230+00:00",
   "alles_gut": true,
   "statusbot": "active",
   "server": {
     "platte_pct": 77,
     "platte_frei": "18G",
-    "last": "0.13 0.12 0.09",
-    "speicher_frei_pct": 80,
-    "api_ms": 292,
+    "last": "0.06 0.12 0.09",
+    "speicher_frei_pct": 79,
+    "api_ms": 272,
     "uhr_abweichung_s": 0.1
   },
   "server_probleme": [],
@@ -37,32 +37,32 @@
       "name": "Projekt 4 — Neulistungen",
       "probleme": [],
       "hinweise": [
-        "Einstiegs-Slippage je Regel (Median, + = zu unseren Lasten): bithumb +0.26 % (n=8), coinbase +0.15 % (n=1), upbit +0.67 % (n=6)"
+        "Einstiegs-Slippage je Regel (Median, + = zu unseren Lasten): bithumb +0.36 % (n=9), coinbase +0.15 % (n=1), upbit +1.05 % (n=7)"
       ],
       "timer": "active",
       "lauf_vor_h": 0.3,
       "exit": "0",
       "live": true,
-      "positionen": 0,
-      "ergebnis_pct": 11.02,
-      "im_markt_pct": 0,
+      "positionen": 2,
+      "ergebnis_pct": 11.31,
+      "im_markt_pct": 22,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
-      "slippage_median_pct": 0.293,
-      "slippage_trades": 15,
+      "slippage_median_pct": 0.362,
+      "slippage_trades": 17,
       "log": [
-        "2026-12-21T00:10:02.918591+00:00  INFO   QNTUSDT: Tag 5 von 7, Kurs 122.85, Stand … USDT.",
-        "2026-12-21T00:10:27.562664+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt.",
-        "2026-12-22T00:10:18.979761+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-22T00:10:20.327686+00:00  INFO   BNBUSDT: Tag 6 von 7, Kurs 441.42, Stand … USDT.",
-        "2026-12-22T00:10:20.945791+00:00  INFO   MEMEUSDT: Tag 6 von 7, Kurs 0.0003299, Stand … USDT.",
-        "2026-12-22T00:10:21.557442+00:00  INFO   QNTUSDT: Tag 6 von 7, Kurs 115.65, Stand … USDT.",
-        "2026-12-22T00:10:53.129105+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 3 offen, 12 erledigt.",
-        "2026-12-23T00:10:08.383992+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-23T00:10:09.955269+00:00  INFO   BNBUSDT: Position geschlossen (0.35).",
-        "2026-12-23T00:10:10.796444+00:00  INFO   MEMEUSDT: Position geschlossen (139315).",
-        "2026-12-23T00:10:11.653356+00:00  INFO   QNTUSDT: Position geschlossen (0.44).",
-        "2026-12-23T00:10:24.710336+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 0 offen, 15 erledigt."
+        "2026-12-23T00:10:24.710336+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 0 offen, 15 erledigt.",
+        "2026-12-24T00:10:19.630964+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-24T00:10:21.156188+00:00  INFO   KUAISHOUBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
+        "2026-12-24T00:10:21.156437+00:00  INFO   MEITUANBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
+        "2026-12-24T00:10:21.156516+00:00  INFO   NVDLBUSDT: neu im Binance-Spot, kein Bitget-Perp.",
+        "2026-12-24T00:10:25.745593+00:00  INFO   DIAUSDT: SHORT 807 eroeffnet (upbit), Stop 0.22296.",
+        "2026-12-24T00:10:31.484531+00:00  INFO   DGAIUSDT: SHORT 69 eroeffnet (bithumb), Stop 0.86628.",
+        "2026-12-24T00:11:08.513335+00:00  INFO   Papier Upbit (aufheb): SKYUSDT SHORT 0.04479, Stop 0.053748.",
+        "2026-12-24T00:11:08.513622+00:00  INFO   Papier Upbit (aufheb): USDSUSDT kein Bitget-Perp.",
+        "2026-12-24T00:11:09.414802+00:00  INFO   Papier Bithumb (aufheb): SKYUSDT schon offen.",
+        "2026-12-24T00:11:09.415021+00:00  INFO   Papier Bithumb (aufheb): USDSUSDT kein Bitget-Perp.",
+        "2026-12-24T00:11:09.416076+00:00  INFO   Fertig. 934 Kontrakte, 0 in Beobachtung, 2 offen, 15 erledigt."
       ]
     }
   ],
@@ -177,6 +177,13 @@
         "art": "delist",
         "notiz_am": "2026-12-18",
         "ein_am": "2026-12-19"
+      },
+      {
+        "symbol": "SKYUSDT",
+        "quelle": "Upbit",
+        "art": "aufheb",
+        "notiz_am": "2026-12-23",
+        "ein_am": "2026-12-24"
       }
     ]
   }
