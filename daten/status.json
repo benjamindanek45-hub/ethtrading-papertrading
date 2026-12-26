@@ -1,14 +1,14 @@
 {
-  "zeit": "2026-12-25T00:30:04.398135+00:00",
+  "zeit": "2026-12-26T00:30:06.409242+00:00",
   "alles_gut": false,
   "statusbot": "active",
   "server": {
-    "platte_pct": 76,
+    "platte_pct": 77,
     "platte_frei": "18G",
-    "last": "0.17 0.12 0.15",
-    "speicher_frei_pct": 80,
-    "api_ms": 279,
-    "uhr_abweichung_s": 0.1
+    "last": "0.06 0.09 0.09",
+    "speicher_frei_pct": 81,
+    "api_ms": 317,
+    "uhr_abweichung_s": 0.2
   },
   "server_probleme": [],
   "bruecke_probleme": [],
@@ -47,25 +47,25 @@
       "exit": "0",
       "live": true,
       "positionen": 3,
-      "ergebnis_pct": 10.56,
-      "im_markt_pct": 27,
+      "ergebnis_pct": 10.48,
+      "im_markt_pct": 26,
       "fehlerzeilen": 1,
       "uebersprungen": 0,
       "slippage_median_pct": 0.387,
       "slippage_trades": 18,
       "log": [
-        "2026-12-25T00:10:04.355928+00:00  INFO   ONUSDT: neu gelistet, wird in diesem Lauf bewertet.",
-        "2026-12-25T00:10:04.356051+00:00  INFO   NXPIUSDT: neu gelistet, wird in diesem Lauf bewertet.",
-        "2026-12-25T00:10:04.625687+00:00  INFO   SSTOCKUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-25T00:10:04.881590+00:00  INFO   IVVUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-25T00:10:05.129522+00:00  INFO   RBLXSTOCKUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-25T00:10:05.389464+00:00  INFO   ONUSDT: verworfen — Umsatz 0.1 Mio unter 20, tokenisierte Aktie.",
-        "2026-12-25T00:10:05.687953+00:00  INFO   NXPIUSDT: verworfen — Umsatz 0.0 Mio unter 20, tokenisierte Aktie.",
         "2026-12-25T00:10:25.975909+00:00  FEHLER NOTUSDT: STOP NICHT GESETZT: /api/v2/mix/order/place-tpsl-order nach 4 Versuchen: RuntimeError: Bitget 43023: Insufficient position, can no",
         "2026-12-25T00:10:25.976107+00:00  INFO   NOTUSDT: SHORT 176616 eroeffnet (bithumb), Stop 0.00033972.",
         "2026-12-25T00:10:44.646464+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
         "2026-12-25T00:10:45.895112+00:00  INFO   Papier Bithumb (aufheb): CYBERUSDT SHORT 0.1632, Stop 0.19584.",
-        "2026-12-25T00:10:45.896192+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt."
+        "2026-12-25T00:10:45.896192+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
+        "2026-12-26T00:10:02.227816+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-26T00:10:03.353704+00:00  INFO   DIAUSDT: Tag 2 von 7, Kurs 0.1561, Stand … USDT.",
+        "2026-12-26T00:10:03.872289+00:00  INFO   DGAIUSDT: Tag 2 von 7, Kurs 0.7069, Stand … USDT.",
+        "2026-12-26T00:10:04.380538+00:00  INFO   NOTUSDT: Tag 1 von 7, Kurs 0.000288, Stand … USDT.",
+        "2026-12-26T00:10:16.527440+00:00  WARN   Papier Upbit: '이니시아(INIT) 거래지원 종료 안내 (1/25 15:00)' vom 2026-12-24 — Lauf verpasst.",
+        "2026-12-26T00:10:16.527734+00:00  WARN   Papier Upbit: '사이버(CYBER) 거래 유의 종목 지정 해제 안내' vom 2026-12-24 — Lauf verpasst.",
+        "2026-12-26T00:10:17.474174+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt."
       ]
     }
   ],
@@ -171,16 +171,19 @@
         "ende_am": "2026-12-21",
         "ende": "Stop",
         "netto_pct": -20.62
-      }
-    ],
-    "offen": [
+      },
       {
         "symbol": "CVCUSDT",
         "quelle": "Upbit",
         "art": "delist",
         "notiz_am": "2026-12-18",
-        "ein_am": "2026-12-19"
-      },
+        "ein_am": "2026-12-19",
+        "ende_am": "2026-12-26",
+        "ende": "Zeit",
+        "netto_pct": 9.658
+      }
+    ],
+    "offen": [
       {
         "symbol": "SKYUSDT",
         "quelle": "Upbit",
