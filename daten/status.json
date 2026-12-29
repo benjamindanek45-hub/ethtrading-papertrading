@@ -1,13 +1,13 @@
 {
-  "zeit": "2026-12-28T00:30:24.116042+00:00",
+  "zeit": "2026-12-29T00:30:24.569174+00:00",
   "alles_gut": true,
   "statusbot": "active",
   "server": {
     "platte_pct": 77,
-    "platte_frei": "18G",
-    "last": "0.03 0.07 0.08",
-    "speicher_frei_pct": 81,
-    "api_ms": 335,
+    "platte_frei": "17G",
+    "last": "0.15 0.19 0.22",
+    "speicher_frei_pct": 80,
+    "api_ms": 353,
     "uhr_abweichung_s": 0.2
   },
   "server_probleme": [],
@@ -44,25 +44,25 @@
       "exit": "0",
       "live": true,
       "positionen": 3,
-      "ergebnis_pct": 11.02,
+      "ergebnis_pct": 10.86,
       "im_markt_pct": 25,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.387,
       "slippage_trades": 18,
       "log": [
-        "2026-12-26T00:10:17.474174+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
-        "2026-12-27T00:10:06.848706+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-27T00:10:08.158553+00:00  INFO   DIAUSDT: Tag 3 von 7, Kurs 0.1461, Stand … USDT.",
-        "2026-12-27T00:10:08.784120+00:00  INFO   DGAIUSDT: Tag 3 von 7, Kurs 0.6904, Stand … USDT.",
-        "2026-12-27T00:10:09.396733+00:00  INFO   NOTUSDT: Tag 2 von 7, Kurs 0.0002972, Stand … USDT.",
-        "2026-12-27T00:10:16.334637+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
         "2026-12-28T00:10:21.250822+00:00  INFO   === Lauf LIVE ===",
         "2026-12-28T00:10:22.575313+00:00  INFO   DIAUSDT: Tag 4 von 7, Kurs 0.1468, Stand … USDT.",
         "2026-12-28T00:10:23.204648+00:00  INFO   DGAIUSDT: Tag 4 von 7, Kurs 0.7097, Stand … USDT.",
         "2026-12-28T00:10:23.817343+00:00  INFO   NOTUSDT: Tag 3 von 7, Kurs 0.0002784, Stand … USDT.",
         "2026-12-28T00:10:45.930279+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
-        "2026-12-28T00:10:46.845745+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt."
+        "2026-12-28T00:10:46.845745+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
+        "2026-12-29T00:10:01.210809+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-29T00:10:02.707830+00:00  INFO   DIAUSDT: Tag 5 von 7, Kurs 0.1468, Stand … USDT.",
+        "2026-12-29T00:10:03.027894+00:00  INFO   DGAIUSDT: Tag 5 von 7, Kurs 0.7198, Stand … USDT.",
+        "2026-12-29T00:10:03.349784+00:00  INFO   NOTUSDT: Tag 4 von 7, Kurs 0.0002674, Stand … USDT.",
+        "2026-12-29T00:10:24.957656+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
+        "2026-12-29T00:10:25.862471+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt."
       ]
     }
   ],
@@ -353,18 +353,18 @@
     "offen": [
       {
         "symbol": "DGAIUSDT",
-        "kurs_pct": 1.17,
-        "funding_pct": 0.11
+        "kurs_pct": -0.64,
+        "funding_pct": 0.14
       },
       {
         "symbol": "DIAUSDT",
-        "kurs_pct": 18.67,
-        "funding_pct": -19.13
+        "kurs_pct": 18.0,
+        "funding_pct": -19.77
       },
       {
         "symbol": "NOTUSDT",
-        "kurs_pct": 1.21,
-        "funding_pct": -0.69
+        "kurs_pct": 4.51,
+        "funding_pct": -0.9
       }
     ]
   }
