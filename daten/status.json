@@ -1,14 +1,14 @@
 {
-  "zeit": "2026-12-29T00:30:24.569174+00:00",
-  "alles_gut": true,
+  "zeit": "2026-12-30T00:30:03.164770+00:00",
+  "alles_gut": false,
   "statusbot": "active",
   "server": {
-    "platte_pct": 77,
-    "platte_frei": "17G",
-    "last": "0.15 0.19 0.22",
-    "speicher_frei_pct": 80,
-    "api_ms": 353,
-    "uhr_abweichung_s": 0.2
+    "platte_pct": 80,
+    "platte_frei": "15G",
+    "last": "0.35 0.65 0.62",
+    "speicher_frei_pct": 79,
+    "api_ms": 341,
+    "uhr_abweichung_s": 0.1
   },
   "server_probleme": [],
   "bruecke_probleme": [],
@@ -35,7 +35,9 @@
     {
       "kurz": "neulistung",
       "name": "Projekt 4 — Neulistungen",
-      "probleme": [],
+      "probleme": [
+        "Papier Upbit: seit mindestens 3 Laeufen keine Daten — die Regel ruht"
+      ],
       "hinweise": [
         "Einstiegs-Slippage je Regel (Median, + = zu unseren Lasten): bithumb +0.39 % (n=10), coinbase +0.15 % (n=1), upbit +1.05 % (n=7)"
       ],
@@ -44,25 +46,25 @@
       "exit": "0",
       "live": true,
       "positionen": 3,
-      "ergebnis_pct": 10.86,
-      "im_markt_pct": 25,
+      "ergebnis_pct": 10.04,
+      "im_markt_pct": 26,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.387,
       "slippage_trades": 18,
       "log": [
-        "2026-12-28T00:10:21.250822+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-28T00:10:22.575313+00:00  INFO   DIAUSDT: Tag 4 von 7, Kurs 0.1468, Stand … USDT.",
-        "2026-12-28T00:10:23.204648+00:00  INFO   DGAIUSDT: Tag 4 von 7, Kurs 0.7097, Stand … USDT.",
-        "2026-12-28T00:10:23.817343+00:00  INFO   NOTUSDT: Tag 3 von 7, Kurs 0.0002784, Stand … USDT.",
-        "2026-12-28T00:10:45.930279+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError — heute ausgelassen.",
-        "2026-12-28T00:10:46.845745+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
-        "2026-12-29T00:10:01.210809+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-29T00:10:02.707830+00:00  INFO   DIAUSDT: Tag 5 von 7, Kurs 0.1468, Stand … USDT.",
         "2026-12-29T00:10:03.027894+00:00  INFO   DGAIUSDT: Tag 5 von 7, Kurs 0.7198, Stand … USDT.",
         "2026-12-29T00:10:03.349784+00:00  INFO   NOTUSDT: Tag 4 von 7, Kurs 0.0002674, Stand … USDT.",
         "2026-12-29T00:10:24.957656+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
-        "2026-12-29T00:10:25.862471+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt."
+        "2026-12-29T00:10:25.862471+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
+        "2026-12-30T00:10:00.209264+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-30T00:10:01.382930+00:00  INFO   DIAUSDT: Tag 6 von 7, Kurs 0.1506, Stand … USDT.",
+        "2026-12-30T00:10:01.656563+00:00  INFO   DGAIUSDT: Tag 6 von 7, Kurs 0.7155, Stand … USDT.",
+        "2026-12-30T00:10:01.909378+00:00  INFO   NOTUSDT: Tag 5 von 7, Kurs 0.0002688, Stand … USDT.",
+        "2026-12-30T00:10:04.621878+00:00  INFO   ICNTUSDT: Signal am Upbit-KRW-Markt, aber Topf 'upbit' ist voll — ausgelassen.",
+        "2026-12-30T00:10:06.656725+00:00  INFO   DIAUSDT: Signal am Bithumb-KRW-Markt, Position schon offen.",
+        "2026-12-30T00:10:25.359840+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
+        "2026-12-30T00:10:26.263177+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt."
       ]
     }
   ],
@@ -353,18 +355,18 @@
     "offen": [
       {
         "symbol": "DGAIUSDT",
-        "kurs_pct": -0.64,
-        "funding_pct": 0.14
+        "kurs_pct": 0.03,
+        "funding_pct": 0.17
       },
       {
         "symbol": "DIAUSDT",
-        "kurs_pct": 18.0,
-        "funding_pct": -19.77
+        "kurs_pct": 15.72,
+        "funding_pct": -22.05
       },
       {
         "symbol": "NOTUSDT",
-        "kurs_pct": 4.51,
-        "funding_pct": -0.9
+        "kurs_pct": 4.66,
+        "funding_pct": -1.1
       }
     ]
   }
