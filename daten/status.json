@@ -1,14 +1,14 @@
 {
-  "zeit": "2026-12-30T00:30:03.164770+00:00",
-  "alles_gut": false,
+  "zeit": "2026-12-31T00:30:04.451123+00:00",
+  "alles_gut": true,
   "statusbot": "active",
   "server": {
-    "platte_pct": 80,
+    "platte_pct": 81,
     "platte_frei": "15G",
-    "last": "0.35 0.65 0.62",
-    "speicher_frei_pct": 79,
-    "api_ms": 341,
-    "uhr_abweichung_s": 0.1
+    "last": "0.97 0.55 0.45",
+    "speicher_frei_pct": 74,
+    "api_ms": 360,
+    "uhr_abweichung_s": 0.2
   },
   "server_probleme": [],
   "bruecke_probleme": [],
@@ -35,36 +35,35 @@
     {
       "kurz": "neulistung",
       "name": "Projekt 4 — Neulistungen",
-      "probleme": [
-        "Papier Upbit: seit mindestens 3 Laeufen keine Daten — die Regel ruht"
-      ],
+      "probleme": [],
       "hinweise": [
+        "Papier Upbit: seit mindestens 3 Laeufen keine Daten (nur Papier, wird nachgeholt)",
         "Einstiegs-Slippage je Regel (Median, + = zu unseren Lasten): bithumb +0.39 % (n=10), coinbase +0.15 % (n=1), upbit +1.05 % (n=7)"
       ],
       "timer": "active",
       "lauf_vor_h": 0.3,
       "exit": "0",
       "live": true,
-      "positionen": 3,
-      "ergebnis_pct": 10.04,
-      "im_markt_pct": 26,
+      "positionen": 1,
+      "ergebnis_pct": 10.23,
+      "im_markt_pct": 6,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.387,
       "slippage_trades": 18,
       "log": [
-        "2026-12-29T00:10:03.027894+00:00  INFO   DGAIUSDT: Tag 5 von 7, Kurs 0.7198, Stand … USDT.",
-        "2026-12-29T00:10:03.349784+00:00  INFO   NOTUSDT: Tag 4 von 7, Kurs 0.0002674, Stand … USDT.",
-        "2026-12-29T00:10:24.957656+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
-        "2026-12-29T00:10:25.862471+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
-        "2026-12-30T00:10:00.209264+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-30T00:10:01.382930+00:00  INFO   DIAUSDT: Tag 6 von 7, Kurs 0.1506, Stand … USDT.",
         "2026-12-30T00:10:01.656563+00:00  INFO   DGAIUSDT: Tag 6 von 7, Kurs 0.7155, Stand … USDT.",
         "2026-12-30T00:10:01.909378+00:00  INFO   NOTUSDT: Tag 5 von 7, Kurs 0.0002688, Stand … USDT.",
         "2026-12-30T00:10:04.621878+00:00  INFO   ICNTUSDT: Signal am Upbit-KRW-Markt, aber Topf 'upbit' ist voll — ausgelassen.",
         "2026-12-30T00:10:06.656725+00:00  INFO   DIAUSDT: Signal am Bithumb-KRW-Markt, Position schon offen.",
         "2026-12-30T00:10:25.359840+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
-        "2026-12-30T00:10:26.263177+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt."
+        "2026-12-30T00:10:26.263177+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
+        "2026-12-31T00:10:01.025695+00:00  INFO   === Lauf LIVE ===",
+        "2026-12-31T00:10:07.163212+00:00  INFO   DIAUSDT: Position geschlossen (807).",
+        "2026-12-31T00:10:12.340359+00:00  INFO   DGAIUSDT: Position geschlossen (69).",
+        "2026-12-31T00:10:12.596406+00:00  INFO   NOTUSDT: Tag 6 von 7, Kurs 0.00028, Stand … USDT.",
+        "2026-12-31T00:10:33.702558+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
+        "2026-12-31T00:10:34.611184+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 1 offen, 17 erledigt."
       ]
     }
   ],
@@ -180,16 +179,19 @@
         "ende_am": "2026-12-26",
         "ende": "Zeit",
         "netto_pct": 9.658
-      }
-    ],
-    "offen": [
+      },
       {
         "symbol": "SKYUSDT",
         "quelle": "Upbit",
         "art": "aufheb",
         "notiz_am": "2026-12-23",
-        "ein_am": "2026-12-24"
-      },
+        "ein_am": "2026-12-24",
+        "ende_am": "2026-12-31",
+        "ende": "Zeit",
+        "netto_pct": 1.434
+      }
+    ],
+    "offen": [
       {
         "symbol": "CYBERUSDT",
         "quelle": "Bithumb",
@@ -350,23 +352,33 @@
         "kurs_pct": -8.34,
         "echt_pct": -8.9,
         "funding_pct": 0.14
+      },
+      {
+        "symbol": "DIAUSDT",
+        "quelle": "upbit",
+        "ein_am": "2026-12-24",
+        "ende_am": "2026-12-31",
+        "ende": "Zeit",
+        "kurs_pct": 22.01,
+        "echt_pct": -3.56,
+        "funding_pct": -22.29
+      },
+      {
+        "symbol": "DGAIUSDT",
+        "quelle": "bithumb",
+        "ein_am": "2026-12-24",
+        "ende_am": "2026-12-31",
+        "ende": "Zeit",
+        "kurs_pct": 0.62,
+        "echt_pct": 0.18,
+        "funding_pct": 0.2
       }
     ],
     "offen": [
       {
-        "symbol": "DGAIUSDT",
-        "kurs_pct": 0.03,
-        "funding_pct": 0.17
-      },
-      {
-        "symbol": "DIAUSDT",
-        "kurs_pct": 15.72,
-        "funding_pct": -22.05
-      },
-      {
         "symbol": "NOTUSDT",
-        "kurs_pct": 4.66,
-        "funding_pct": -1.1
+        "kurs_pct": -0.39,
+        "funding_pct": -1.21
       }
     ]
   }
