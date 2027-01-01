@@ -1,14 +1,14 @@
 {
-  "zeit": "2026-12-31T00:30:04.451123+00:00",
+  "zeit": "2027-01-01T00:30:23.887411+00:00",
   "alles_gut": true,
   "statusbot": "active",
   "server": {
     "platte_pct": 81,
     "platte_frei": "15G",
-    "last": "0.97 0.55 0.45",
-    "speicher_frei_pct": 74,
-    "api_ms": 360,
-    "uhr_abweichung_s": 0.2
+    "last": "0.16 0.09 0.09",
+    "speicher_frei_pct": 80,
+    "api_ms": 305,
+    "uhr_abweichung_s": 0.1
   },
   "server_probleme": [],
   "bruecke_probleme": [],
@@ -44,26 +44,26 @@
       "lauf_vor_h": 0.3,
       "exit": "0",
       "live": true,
-      "positionen": 1,
-      "ergebnis_pct": 10.23,
-      "im_markt_pct": 6,
+      "positionen": 0,
+      "ergebnis_pct": 10.19,
+      "im_markt_pct": 0,
       "fehlerzeilen": 0,
       "uebersprungen": 0,
       "slippage_median_pct": 0.387,
       "slippage_trades": 18,
       "log": [
-        "2026-12-30T00:10:01.656563+00:00  INFO   DGAIUSDT: Tag 6 von 7, Kurs 0.7155, Stand … USDT.",
-        "2026-12-30T00:10:01.909378+00:00  INFO   NOTUSDT: Tag 5 von 7, Kurs 0.0002688, Stand … USDT.",
-        "2026-12-30T00:10:04.621878+00:00  INFO   ICNTUSDT: Signal am Upbit-KRW-Markt, aber Topf 'upbit' ist voll — ausgelassen.",
-        "2026-12-30T00:10:06.656725+00:00  INFO   DIAUSDT: Signal am Bithumb-KRW-Markt, Position schon offen.",
-        "2026-12-30T00:10:25.359840+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
         "2026-12-30T00:10:26.263177+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
         "2026-12-31T00:10:01.025695+00:00  INFO   === Lauf LIVE ===",
         "2026-12-31T00:10:07.163212+00:00  INFO   DIAUSDT: Position geschlossen (807).",
         "2026-12-31T00:10:12.340359+00:00  INFO   DGAIUSDT: Position geschlossen (69).",
         "2026-12-31T00:10:12.596406+00:00  INFO   NOTUSDT: Tag 6 von 7, Kurs 0.00028, Stand … USDT.",
         "2026-12-31T00:10:33.702558+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
-        "2026-12-31T00:10:34.611184+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 1 offen, 17 erledigt."
+        "2026-12-31T00:10:34.611184+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 1 offen, 17 erledigt.",
+        "2027-01-01T00:10:21.215880+00:00  INFO   === Lauf LIVE ===",
+        "2027-01-01T00:10:27.269145+00:00  INFO   NOTUSDT: Position geschlossen (176610).",
+        "2027-01-01T00:10:28.235725+00:00  INFO   USDGOUSDT: neu am Upbit-KRW-Markt, kein Bitget-Perp.",
+        "2027-01-01T00:10:47.469724+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
+        "2027-01-01T00:10:48.380826+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 0 offen, 18 erledigt."
       ]
     }
   ],
@@ -189,17 +189,19 @@
         "ende_am": "2026-12-31",
         "ende": "Zeit",
         "netto_pct": 1.434
-      }
-    ],
-    "offen": [
+      },
       {
         "symbol": "CYBERUSDT",
         "quelle": "Bithumb",
         "art": "aufheb",
         "notiz_am": "2026-12-24",
-        "ein_am": "2026-12-25"
+        "ein_am": "2026-12-25",
+        "ende_am": "2027-01-01",
+        "ende": "Zeit",
+        "netto_pct": 4.404
       }
-    ]
+    ],
+    "offen": []
   },
   "p4_echt": {
     "erledigt": [
@@ -372,14 +374,18 @@
         "kurs_pct": 0.62,
         "echt_pct": 0.18,
         "funding_pct": 0.2
-      }
-    ],
-    "offen": [
+      },
       {
         "symbol": "NOTUSDT",
-        "kurs_pct": -0.39,
-        "funding_pct": -1.21
+        "quelle": "bithumb",
+        "ein_am": "2026-12-25",
+        "ende_am": "2027-01-01",
+        "ende": "Zeit",
+        "kurs_pct": -0.22,
+        "echt_pct": -2.2,
+        "funding_pct": -1.2
       }
-    ]
+    ],
+    "offen": []
   }
 }
