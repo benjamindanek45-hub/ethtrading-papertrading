@@ -1,14 +1,14 @@
 {
-  "zeit": "2027-01-01T00:30:23.887411+00:00",
+  "zeit": "2027-01-02T00:30:07.723489+00:00",
   "alles_gut": true,
   "statusbot": "active",
   "server": {
-    "platte_pct": 81,
+    "platte_pct": 80,
     "platte_frei": "15G",
-    "last": "0.16 0.09 0.09",
-    "speicher_frei_pct": 80,
-    "api_ms": 305,
-    "uhr_abweichung_s": 0.1
+    "last": "0.11 0.13 0.10",
+    "speicher_frei_pct": 79,
+    "api_ms": 412,
+    "uhr_abweichung_s": 0.2
   },
   "server_probleme": [],
   "bruecke_probleme": [],
@@ -37,7 +37,6 @@
       "name": "Projekt 4 — Neulistungen",
       "probleme": [],
       "hinweise": [
-        "Papier Upbit: seit mindestens 3 Laeufen keine Daten (nur Papier, wird nachgeholt)",
         "Einstiegs-Slippage je Regel (Median, + = zu unseren Lasten): bithumb +0.39 % (n=10), coinbase +0.15 % (n=1), upbit +1.05 % (n=7)"
       ],
       "timer": "active",
@@ -52,9 +51,6 @@
       "slippage_median_pct": 0.387,
       "slippage_trades": 18,
       "log": [
-        "2026-12-30T00:10:26.263177+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 3 offen, 15 erledigt.",
-        "2026-12-31T00:10:01.025695+00:00  INFO   === Lauf LIVE ===",
-        "2026-12-31T00:10:07.163212+00:00  INFO   DIAUSDT: Position geschlossen (807).",
         "2026-12-31T00:10:12.340359+00:00  INFO   DGAIUSDT: Position geschlossen (69).",
         "2026-12-31T00:10:12.596406+00:00  INFO   NOTUSDT: Tag 6 von 7, Kurs 0.00028, Stand … USDT.",
         "2026-12-31T00:10:33.702558+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
@@ -63,7 +59,10 @@
         "2027-01-01T00:10:27.269145+00:00  INFO   NOTUSDT: Position geschlossen (176610).",
         "2027-01-01T00:10:28.235725+00:00  INFO   USDGOUSDT: neu am Upbit-KRW-Markt, kein Bitget-Perp.",
         "2027-01-01T00:10:47.469724+00:00  WARN   Papier Upbit: RuntimeError: api-manager.upbit.com nach 4 Versuchen: HTTPError 429 — heute ausgelassen.",
-        "2027-01-01T00:10:48.380826+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 0 offen, 18 erledigt."
+        "2027-01-01T00:10:48.380826+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 0 offen, 18 erledigt.",
+        "2027-01-02T00:10:21.243349+00:00  INFO   === Lauf LIVE ===",
+        "2027-01-02T00:10:24.417000+00:00  INFO   Papier Upbit (warnung): TAOUSDT SHORT 156.61, Stop 187.932.",
+        "2027-01-02T00:10:25.338495+00:00  INFO   Fertig. 939 Kontrakte, 0 in Beobachtung, 0 offen, 18 erledigt."
       ]
     }
   ],
@@ -201,7 +200,15 @@
         "netto_pct": 4.404
       }
     ],
-    "offen": []
+    "offen": [
+      {
+        "symbol": "TAOUSDT",
+        "quelle": "Upbit",
+        "art": "warnung",
+        "notiz_am": "2026-12-30",
+        "ein_am": "2026-12-31"
+      }
+    ]
   },
   "p4_echt": {
     "erledigt": [
@@ -387,5 +394,28 @@
       }
     ],
     "offen": []
+  },
+  "ohne_geld": {
+    "papierlauf": {
+      "alter_h": 0.2,
+      "beginn": "2027-01-01T01:00:00Z",
+      "schuebe": 0,
+      "davon_mehrtaegig": 0,
+      "kosten_mittel_pct": null,
+      "kaufbar_pct": null,
+      "verpasst_24h": 2,
+      "schub_laeuft": false,
+      "gut": true
+    },
+    "mitschrift": {
+      "alter_h": 0.2,
+      "beginn": "2027-01-01T18:21:00Z",
+      "kontrakte": 927,
+      "funding_tag": "2027-01-01",
+      "groesse_mb": 11.7,
+      "fehler_in_folge": 0,
+      "fehler_text": [],
+      "gut": true
+    }
   }
 }
